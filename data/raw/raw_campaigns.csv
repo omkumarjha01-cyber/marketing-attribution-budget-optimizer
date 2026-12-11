@@ -1,0 +1,48 @@
+campaign_id,campaign_name,channel,objective,funnel_stage,target_region,monthly_budget,start_date,end_date
+CMP-001,Google_Brand_Exact_Core_2025, google search ,Conversion,Bottom,Europe,2063.86,2025-01-01,2025-09-29
+CMP-002,Google_HighIntent_Analytics_SaaS_2025, google search ,Conversion,Bottom,North America,4561.82,2025-02-15,2025-12-21
+CMP-003,Google_Competitor_Comparison_2025, google search ,Conversion,Bottom,North America,3579.3,2025-01-01,2025-09-09
+CMP-004,Google_Enterprise_BI_Solutions_2025, google search ,Lead Gen,Bottom,North America,3750.45,2025-01-01,2025-11-08
+CMP-005,Google_NonBrand_Broad_Generic_2025, google search ,Traffic,Top,North America,6411.06,2025-01-31,2025-11-20
+CMP-006,Google_Retargeting_RLSA_Demo_2025,Google Search,Conversion,Bottom,North America,4045.02,2025-03-02,2025-10-28
+CMP-007,Google_SMB_Pricing_Keywords_2025,Google Search,Conversion,Bottom,APAC,2582.78,2025-01-16,2025-10-26
+CMP-008,Google_Legacy_Broad_Match_Exp_2025,Google Search,Traffic,Top,North America,5406.94,2025-03-02,2025-12-10
+CMP-009,Google_APAC_Search_Expansion_2025,Google Search,Lead Gen,Middle,North America,3419.7,2025-01-01,2025-12-15
+CMP-010,Google_Q4_Promo_Search_Exact_2025,Google Search,Conversion,Bottom,North America,2904.72,2025-09-14,2025-12-31
+CMP-011,Meta_Lookalike_1Pct_Buyers_2025,Meta Ads,Lead Gen,Middle,Europe,,2025-01-16,2025-09-23
+CMP-012,Meta_Retargeting_Cart_Demo_2025,Meta Ads,Conversion,Bottom,Europe,,2025-01-31,2025-11-13
+CMP-013,Meta_UGC_Testimonial_Video_2025,Meta Ads,Awareness,Top,Europe,4028.0,2025-01-01,2025-11-21
+CMP-014,Meta_Carousel_Feature_Launch_2025,Meta Ads,Lead Gen,Middle,North America,2639.63,2025-01-01,2025-12-16
+CMP-015,Meta_Broad_Interest_Cold_01_2025,Meta Ads,Awareness,Top,North America,4466.37,2025-01-01,2025-10-26
+CMP-016,Meta_Broad_Interest_Cold_02_2025,Meta Ads,Traffic,Top,Europe,4995.63,2025-01-01,2025-10-13
+CMP-017,Meta_Webinar_Signup_Promo_2025,Meta Ads,Lead Gen,Middle,North America,2564.85,2025-02-15,2025-10-22
+CMP-018,Meta_LeadForm_Ebook_Download_2025,Meta Ads,Lead Gen,Top,Europe,2244.43,2025-02-15,2025-11-13
+CMP-019,Meta_EU_Growth_Prospecting_2025,Meta Ads,Lead Gen,Top,North America,2940.9,2025-02-15,2025-12-23
+CMP-020,Meta_Dynamic_Product_Retarget_2025,Meta Ads,Conversion,Bottom,North America,2675.2,2025-03-02,2025-11-04
+CMP-021,LinkedIn_VP_Marketing_ABM_Tier1_2025,LinkedIn Ads,Lead Gen,Middle,North America,2231.06,2025-01-01,2025-10-19
+CMP-022,LinkedIn_CFO_ROI_Whitepaper_2025,LinkedIn Ads,Lead Gen,Top,North America,2865.5,2025-01-31,2025-12-28
+CMP-023,LinkedIn_Enterprise_CaseStudy_InMail_2025,LinkedIn Ads,Conversion,Bottom,North America,4235.02,2025-01-16,2025-12-04
+CMP-024,LinkedIn_Data_Leaders_Webinar_2025,LinkedIn Ads,Lead Gen,Middle,North America,2979.5,2025-01-01,2025-12-02
+CMP-025,LinkedIn_Broad_JobTitle_Awareness_2025,LinkedIn Ads,Awareness,Top,Europe,5371.38,2025-01-31,2025-11-21
+CMP-026,LinkedIn_Retargeting_Website_B2B_2025,LinkedIn Ads,Conversion,Bottom,APAC,3412.1,2025-01-01,2025-09-15
+CMP-027,LinkedIn_EMEA_Enterprise_ABM_2025,LinkedIn Ads,Lead Gen,Middle,Europe,2445.68,2025-01-01,2025-12-17
+CMP-028,LinkedIn_MidMarket_Demo_Carousel_2025,LinkedIn Ads,Lead Gen,Middle,North America,4321.66,2025-03-02,2025-12-21
+CMP-029,LinkedIn_Event_Booth_Followup_2025,LinkedIn Ads,Conversion,Bottom,Europe,3473.2,2025-01-31,2025-11-26
+CMP-030,YouTube_Product_Explainer_60s_2025,YouTube Ads,Awareness,Top,Europe,4024.96,2025-03-02,2025-10-29
+CMP-031,YouTube_Customer_Story_Documentary_2025,YouTube Ads,Awareness,Top,Europe,1681.42,2025-01-31,2025-11-01
+CMP-032,YouTube_Competitor_Switch_Bumper_2025,YouTube Ads,Consideration,Middle,APAC,2298.85,2025-01-01,2025-10-23
+CMP-033,YouTube_Unskippable_Brand_Blast_2025,YouTube Ads,Awareness,Top,North America,3493.87,2025-02-15,2025-11-15
+CMP-034,YouTube_Podcast_Sponsor_PreRoll_2025,YouTube Ads,Awareness,Top,LATAM,3452.83,2025-01-31,2025-10-11
+CMP-035,YouTube_Broad_Affinity_Video_Test_2025,YouTube Ads,Awareness,Top,APAC,3978.45,2025-02-15,2025-12-16
+CMP-036,YouTube_Retargeting_Demo_Walkthrough_2025,YouTube Ads,Conversion,Bottom,Europe,1754.69,2025-03-02,2025-11-17
+CMP-037,YouTube_Q4_Product_Keynote_Clips_2025,YouTube Ads,Consideration,Middle,Europe,3498.43,2025-09-29,2025-12-31
+CMP-038,Email_Trial_Onboarding_Drip_2025,Email Marketing,Conversion,Bottom,APAC,803.47,2025-01-16,2025-09-15
+CMP-039,Email_MQL_Nurture_Sequence_2025,Email Marketing,Lead Gen,Middle,North America,630.8,2025-03-02,2025-12-06
+CMP-040,Email_Monthly_Insights_Newsletter_2025,Email Marketing,Retention,Middle,North America,555.1,2025-01-31,2025-10-08
+CMP-041,Email_Abandoned_Demo_Recovery_2025,Email Marketing,Conversion,Bottom,North America,720.78,2025-01-01,2025-12-31
+CMP-042,Email_Quarterly_ROI_Benchmark_2025,Email Marketing,Lead Gen,Middle,APAC,970.06,2025-01-01,2025-11-21
+CMP-043,Email_WinBack_ClosedLost_90d_2025,Email Marketing,Conversion,Bottom,Europe,767.6,2025-01-01,2025-11-04
+CMP-044,Email_Webinar_Reminder_Series_2025,Email Marketing,Conversion,Bottom,APAC,699.2,2025-01-01,2025-12-25
+CMP-045,Email_Annual_Upgrade_Offer_2025,Email Marketing,Conversion,Bottom,Europe,899.54,2025-01-01,2025-11-28
+CMP-001,Google_Brand_Exact_Core_2025, google search ,Conversion,Bottom,Europe,2063.86,2025-01-01,2025-09-29
+CMP-002,Google_HighIntent_Analytics_SaaS_2025, google search ,Conversion,Bottom,North America,4561.82,2025-02-15,2025-12-21

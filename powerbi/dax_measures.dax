@@ -1,0 +1,225 @@
+// =============================================================================
+// NovaPulse Digital — Multi-Channel Marketing Attribution & Budget Optimizer
+// Production DAX Measure Library (Organize into a dedicated '_Measures' table)
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// 1. CORE SPEND & AD ENGAGEMENT
+// -----------------------------------------------------------------------------
+Total Ad Spend =
+SUM ( fact_ad_spend[spend] )
+
+Total Impressions =
+SUM ( fact_ad_spend[impressions] )
+
+Total Clicks =
+SUM ( fact_ad_spend[clicks] )
+
+CTR % =
+DIVIDE ( [Total Clicks], [Total Impressions], 0 )
+
+Avg CPC =
+DIVIDE ( [Total Ad Spend], [Total Clicks], 0 )
+
+CPM =
+DIVIDE ( [Total Ad Spend], [Total Impressions], 0 ) * 1000
+
+
+// -----------------------------------------------------------------------------
+// 2. CRM FUNNEL & REVENUE
+// -----------------------------------------------------------------------------
+Total Leads =
+COUNTROWS ( fact_crm_leads )
+
+Total MQLs =
+SUM ( fact_crm_leads[is_mql] )
+
+Total SQLs =
+SUM ( fact_crm_leads[is_sql] )
+
+Closed Won Deals =
+SUM ( fact_crm_leads[is_won] )
+
+Total CRM Revenue =
+SUM ( fact_crm_leads[deal_value] )
+
+Total 12m LTV =
+SUM ( fact_crm_leads[estimated_12m_ltv] )
+
+Lead to MQL % =
+DIVIDE ( [Total MQLs], [Total Leads], 0 )
+
+MQL to SQL % =
+DIVIDE ( [Total SQLs], [Total MQLs], 0 )
+
+SQL to Won % =
+DIVIDE ( [Closed Won Deals], [Total SQLs], 0 )
+
+Overall Win Rate % =
+DIVIDE ( [Closed Won Deals], [Total Leads], 0 )
+
+Avg Deal Size =
+DIVIDE ( [Total CRM Revenue], [Closed Won Deals], 0 )
+
+Avg Sales Cycle Days =
+AVERAGE ( fact_crm_leads[sales_cycle_days] )
+
+
+// -----------------------------------------------------------------------------
+// 3. MULTI-TOUCH ATTRIBUTION MEASURES (4 MODELS + DYNAMIC SWITCHER)
+// -----------------------------------------------------------------------------
+Last-Touch Revenue =
+SUM ( fact_attribution[rev_last_touch] )
+
+First-Touch Revenue =
+SUM ( fact_attribution[rev_first_touch] )
+
+Linear Revenue =
+SUM ( fact_attribution[rev_linear] )
+
+Time-Decay Revenue =
+SUM ( fact_attribution[rev_time_decay] )
+
+Time-Decay 12m LTV =
+SUM ( fact_attribution[ltv_time_decay] )
+
+Attributed Wins (Time-Decay) =
+CALCULATE (
+    SUM ( fact_attribution[wt_time_decay] ),
+    fact_attribution[is_won] = 1
+)
+
+// Create a disconnected slicer table:
+// AttributionModel = DATATABLE("Model", STRING, {{"Time-Decay"}, {"Last-Touch"}, {"First-Touch"}, {"Linear"}})
+Selected Attribution Revenue =
+VAR SelectedModel = SELECTEDVALUE ( AttributionModel[Model], "Time-Decay" )
+RETURN
+    SWITCH (
+        SelectedModel,
+        "Last-Touch",  [Last-Touch Revenue],
+        "First-Touch", [First-Touch Revenue],
+        "Linear",      [Linear Revenue],
+        "Time-Decay",  [Time-Decay Revenue],
+        [Time-Decay Revenue]
+    )
+
+Selected Attribution ROAS =
+DIVIDE ( [Selected Attribution Revenue], [Total Ad Spend], 0 )
+
+Last-Touch ROAS =
+DIVIDE ( [Last-Touch Revenue], [Total Ad Spend], 0 )
+
+Time-Decay ROAS =
+DIVIDE ( [Time-Decay Revenue], [Total Ad Spend], 0 )
+
+Attribution Credit Shift % (TD vs LT) =
+DIVIDE ( [Time-Decay Revenue] - [Last-Touch Revenue], [Last-Touch Revenue], 0 )
+
+Assisted Conversions (Won) =
+CALCULATE (
+    COUNTROWS ( fact_attribution ),
+    fact_attribution[is_won] = 1,
+    fact_attribution[touch_position] < fact_attribution[total_touches]
+)
+
+Last-Touch Closes (Won) =
+CALCULATE (
+    COUNTROWS ( fact_attribution ),
+    fact_attribution[is_won] = 1,
+    fact_attribution[touch_position] = fact_attribution[total_touches]
+)
+
+Assist to Close Ratio =
+DIVIDE ( [Assisted Conversions (Won)], [Last-Touch Closes (Won)], 0 )
+
+
+// -----------------------------------------------------------------------------
+// 4. UNIT ECONOMICS, WASTED SPEND & BUDGET OPTIMIZATION
+// -----------------------------------------------------------------------------
+Blended MER (ROAS) =
+DIVIDE ( [Total CRM Revenue], [Total Ad Spend], 0 )
+
+Attributed CAC =
+DIVIDE ( [Total Ad Spend], [Attributed Wins (Time-Decay)], 0 )
+
+LTV to CAC Ratio =
+DIVIDE ( [Time-Decay 12m LTV], [Total Ad Spend], 0 )
+
+Wasted Campaign Spend =
+SUMX (
+    VALUES ( dim_campaign[campaign_id] ),
+    VAR CampSpend = [Total Ad Spend]
+    VAR CampROAS  = [Time-Decay ROAS]
+    RETURN IF ( CampSpend >= 10000 && CampROAS < 1.0, CampSpend, 0 )
+)
+
+Wasted Spend % of Budget =
+DIVIDE ( [Wasted Campaign Spend], [Total Ad Spend], 0 )
+
+// What-If Parameter in Power BI: 'ReallocPct' (0% to 100%, default 70%)
+// What-If Parameter in Power BI: 'DiminishingFactor' (0.60 to 1.00, default 0.85)
+Star Campaigns Avg ROAS =
+VAR StarTable =
+    FILTER (
+        VALUES ( dim_campaign[campaign_id] ),
+        [Time-Decay ROAS] >= 3.5
+    )
+VAR StarRev   = SUMX ( StarTable, [Time-Decay Revenue] )
+VAR StarSpend = SUMX ( StarTable, [Total Ad Spend] )
+RETURN
+    DIVIDE ( StarRev, StarSpend, 0 )
+
+Wasted Campaign Revenue =
+SUMX (
+    VALUES ( dim_campaign[campaign_id] ),
+    VAR CampSpend = [Total Ad Spend]
+    VAR CampROAS  = [Time-Decay ROAS]
+    RETURN IF ( CampSpend >= 10000 && CampROAS < 1.0, [Time-Decay Revenue], 0 )
+)
+
+Projected Net Revenue Lift =
+VAR CutPct       = COALESCE ( SELECTEDVALUE ( 'ReallocPct'[ReallocPct] ), 0.70 )
+VAR EffFactor    = COALESCE ( SELECTEDVALUE ( 'DiminishingFactor'[DiminishingFactor] ), 0.85 )
+VAR ReallocSpend = [Wasted Campaign Spend] * CutPct
+VAR ForegoneRev  = [Wasted Campaign Revenue] * CutPct
+RETURN
+    ( ReallocSpend * [Star Campaigns Avg ROAS] * EffFactor ) - ForegoneRev
+
+Projected Optimized ROAS =
+DIVIDE ( [Total CRM Revenue] + [Projected Net Revenue Lift], [Total Ad Spend], 0 )
+
+
+// -----------------------------------------------------------------------------
+// 5. TIME INTELLIGENCE (Requires dim_date marked as Date Table on date_key)
+// -----------------------------------------------------------------------------
+Revenue Prior Month =
+CALCULATE (
+    [Total CRM Revenue],
+    DATEADD ( dim_date[date_key], -1, MONTH )
+)
+
+Revenue MoM Growth % =
+DIVIDE ( [Total CRM Revenue] - [Revenue Prior Month], [Revenue Prior Month], 0 )
+
+Spend Prior Month =
+CALCULATE (
+    [Total Ad Spend],
+    DATEADD ( dim_date[date_key], -1, MONTH )
+)
+
+Spend MoM Growth % =
+DIVIDE ( [Total Ad Spend] - [Spend Prior Month], [Spend Prior Month], 0 )
+
+Rolling 3M MER (ROAS) =
+VAR Rev3M =
+    CALCULATE (
+        [Total CRM Revenue],
+        DATESINPERIOD ( dim_date[date_key], MAX ( dim_date[date_key] ), -3, MONTH )
+    )
+VAR Spend3M =
+    CALCULATE (
+        [Total Ad Spend],
+        DATESINPERIOD ( dim_date[date_key], MAX ( dim_date[date_key] ), -3, MONTH )
+    )
+RETURN
+    DIVIDE ( Rev3M, Spend3M, 0 )

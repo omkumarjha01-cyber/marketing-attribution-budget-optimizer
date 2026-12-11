@@ -1,0 +1,5 @@
+table,raw_rows,clean_rows,removed_rows,issues_fixed
+dim_campaign,47,45,2,2 duplicate campaigns removed; 2 missing monthly budgets imputed; channel casing normalized
+fact_ad_spend,12599,12231,368,295 exact duplicates dropped; 37 bot spikes (clicks>impr) & 36 negative spend glitches quarantined; 1704 mixed dates & 1433 currency strings parsed; 169 missing campaign IDs recovered; 12304 raw UTM tags standardized
+fact_crm_leads,6857,6482,375,75 internal QA/test leads removed; 300 duplicate email leads merged (keeping highest funnel stage); 314 '(not set)' UTMs recovered via campaign lookup
+fact_touchpoints,17811,17420,391,366 duplicate touchpoints removed; messy channel_raw tags standardized

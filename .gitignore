@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# Personal prep notes (keep local only, do not push to public portfolio)
+docs/RESUME_AND_INTERVIEW_PREP.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

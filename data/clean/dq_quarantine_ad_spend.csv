@@ -1,0 +1,74 @@
+record_id,date,campaign_name,impressions,clicks,spend,quarantine_reason
+ADS-011343,2025-11-19,Email_Quarterly_ROI_Benchmark_2025,3229,115,-34.48,Billing Glitch: Negative or Zero Spend
+ADS-004177,2025-05-18,Meta_Broad_Interest_Cold_02_2025,8333,12250,200.09,Bot Anomaly: Clicks > Impressions
+ADS-008367,2025-05-11,YouTube_Customer_Story_Documentary_2025,4395,10359,53.49,Bot Anomaly: Clicks > Impressions
+ADS-002667,2025-03-27,Meta_Lookalike_1Pct_Buyers_2025,4160,8830,140.31,Bot Anomaly: Clicks > Impressions
+ADS-001698,2025-04-11,Google_SMB_Pricing_Keywords_2025,351,751,78.04,Bot Anomaly: Clicks > Impressions
+ADS-008243,2025-10-03,YouTube_Product_Explainer_60s_2025,10246,116,-91.32,Billing Glitch: Negative or Zero Spend
+ADS-001251,2025-07-07,Google_NonBrand_Broad_Generic_2025,776,964,183.21,Bot Anomaly: Clicks > Impressions
+ADS-004293,2025-09-16,Meta_Broad_Interest_Cold_02_2025,4311,8706,123.82,Bot Anomaly: Clicks > Impressions
+ADS-009854,2025-09-30,YouTube_Q4_Product_Keynote_Clips_2025,9990,120,-109.80,Billing Glitch: Negative or Zero Spend
+ADS-012263,2025-10-17,Email_Annual_Upgrade_Offer_2025,3250,157,-34.71,Billing Glitch: Negative or Zero Spend
+ADS-003659,2025-09-01,Meta_Carousel_Feature_Launch_2025,2802,54,-50.34,Billing Glitch: Negative or Zero Spend
+ADS-007309,2025-07-15,LinkedIn_EMEA_Enterprise_ABM_2025,1228,2322,90.52,Bot Anomaly: Clicks > Impressions
+ADS-010854,2025-06-27,Email_Abandoned_Demo_Recovery_2025,1456,77,-12.60,Billing Glitch: Negative or Zero Spend
+ADS-003920,2025-06-14,Meta_Broad_Interest_Cold_01_2025,7524,85,-174.97,Billing Glitch: Negative or Zero Spend
+ADS-000415,2025-07-24,Google_HighIntent_Analytics_SaaS_2025,707,1514,130.45,Bot Anomaly: Clicks > Impressions
+ADS-000634,2025-03-17,Google_Competitor_Comparison_2025,521,26,-89.50,Billing Glitch: Negative or Zero Spend
+ADS-004830,2025-02-21,Meta_EU_Growth_Prospecting_2025,6384,8210,112.35,Bot Anomaly: Clicks > Impressions
+ADS-007282,17-Jun-2025,LinkedIn_EMEA_Enterprise_ABM_2025,960,9,-39.92,Billing Glitch: Negative or Zero Spend
+ADS-011248,2025-08-10,Email_Quarterly_ROI_Benchmark_2025,3314,128,-24.52,Billing Glitch: Negative or Zero Spend
+ADS-011839,2025-07-28,Email_Webinar_Reminder_Series_2025,1185,54,-26.42,Billing Glitch: Negative or Zero Spend
+ADS-007047,2025-06-30,LinkedIn_Retargeting_Website_B2B_2025,1903,16,-122.61,Billing Glitch: Negative or Zero Spend
+ADS-000958,2025-06-13,Google_Enterprise_BI_Solutions_2025,824,1589,131.08,Bot Anomaly: Clicks > Impressions
+ADS-001781,2025-07-04,Google_SMB_Pricing_Keywords_2025,387,578,68.54,Bot Anomaly: Clicks > Impressions
+ADS-005282,08/15/2025,Meta_Dynamic_Product_Retarget_2025,4319,5187,138.49,Bot Anomaly: Clicks > Impressions
+ADS-003575,06/05/2025,Meta_Carousel_Feature_Launch_2025,3156,54,-54.71,Billing Glitch: Negative or Zero Spend
+ADS-002827,09/12/2025,Meta_Lookalike_1Pct_Buyers_2025,7199,15561,156.73,Bot Anomaly: Clicks > Impressions
+ADS-000477,2025-09-25,Google_HighIntent_Analytics_SaaS_2025,692,44,-181.94,Billing Glitch: Negative or Zero Spend
+ADS-005554,2025-07-21,LinkedIn_VP_Marketing_ABM_Tier1_2025,1229,2127,79.72,Bot Anomaly: Clicks > Impressions
+ADS-006261,2025-11-23,LinkedIn_Enterprise_CaseStudy_InMail_2025,1512,17,-105.57,Billing Glitch: Negative or Zero Spend
+ADS-006530,2025-10-05,LinkedIn_Data_Leaders_Webinar_2025,819,8,-90.23,Billing Glitch: Negative or Zero Spend
+ADS-003051,2025-09-06,Meta_Retargeting_Cart_Demo_2025,5552,12801,172.64,Bot Anomaly: Clicks > Impressions
+ADS-008751,2025-08-24,YouTube_Competitor_Switch_Bumper_2025,4674,5416,66.57,Bot Anomaly: Clicks > Impressions
+ADS-011763,2025-05-07,Email_Webinar_Reminder_Series_2025,2249,86,-13.11,Billing Glitch: Negative or Zero Spend
+ADS-000835,2025-02-02,Google_Enterprise_BI_Solutions_2025,468,756,84.42,Bot Anomaly: Clicks > Impressions
+ADS-004158,2025-04-25,Meta_Broad_Interest_Cold_02_2025,5605,74,-134.46,Billing Glitch: Negative or Zero Spend
+ADS-002946,2025-05-24,Meta_Retargeting_Cart_Demo_2025,7191,128,-79.57,Billing Glitch: Negative or Zero Spend
+ADS-006917,02/18/2025,LinkedIn_Retargeting_Website_B2B_2025,1061,1604,103.88,Bot Anomaly: Clicks > Impressions
+ADS-010669,2025-09-19,Email_Monthly_Insights_Newsletter_2025,2186,2643,20.47,Bot Anomaly: Clicks > Impressions
+ADS-009376,2025-04-18,YouTube_Broad_Affinity_Video_Test_2025,10199,11835,122.36,Bot Anomaly: Clicks > Impressions
+ADS-003122,2025-01-05,Meta_UGC_Testimonial_Video_2025,5421,80,-156.36,Billing Glitch: Negative or Zero Spend
+ADS-008332,2025-04-05,YouTube_Customer_Story_Documentary_2025,4211,36,-45.77,Billing Glitch: Negative or Zero Spend
+ADS-008294,2025-02-26,YouTube_Customer_Story_Documentary_2025,3165,7351,59.82,Bot Anomaly: Clicks > Impressions
+ADS-003758,12/11/2025,Meta_Carousel_Feature_Launch_2025,3811,71,-84.95,Billing Glitch: Negative or Zero Spend
+ADS-008077,2025-04-17,YouTube_Product_Explainer_60s_2025,14152,137,-86.21,Billing Glitch: Negative or Zero Spend
+ADS-000068,2025-03-11,Google_Brand_Exact_Core_2025,260,619,76.15,Bot Anomaly: Clicks > Impressions
+ADS-000196,07/25/2025,Google_Brand_Exact_Core_2025,345,19,-42.87,Billing Glitch: Negative or Zero Spend
+ADS-008678,2025-06-09,YouTube_Competitor_Switch_Bumper_2025,6659,69,-92.68,Billing Glitch: Negative or Zero Spend
+ADS-006916,2025-02-17,LinkedIn_Retargeting_Website_B2B_2025,1467,2097,88.35,Bot Anomaly: Clicks > Impressions
+ADS-000153,2025-06-10,Google_Brand_Exact_Core_2025,367,21,-43.24,Billing Glitch: Negative or Zero Spend
+ADS-008498,2025-09-28,YouTube_Customer_Story_Documentary_2025,7272,11947,80.35,Bot Anomaly: Clicks > Impressions
+ADS-003620,2025-07-21,Meta_Carousel_Feature_Launch_2025,2434,41,-45.74,Billing Glitch: Negative or Zero Spend
+ADS-003238,2025-05-10,Meta_UGC_Testimonial_Video_2025,7521,130,-190.60,Billing Glitch: Negative or Zero Spend
+ADS-011976,2025-12-18,Email_Webinar_Reminder_Series_2025,2050,3595,27.24,Bot Anomaly: Clicks > Impressions
+ADS-007227,2025-04-21,LinkedIn_EMEA_Enterprise_ABM_2025,1526,10,-73.14,Billing Glitch: Negative or Zero Spend
+ADS-003135,2025-01-19,Meta_UGC_Testimonial_Video_2025,3670,71,-59.51,Billing Glitch: Negative or Zero Spend
+ADS-007430,2025-11-17,LinkedIn_EMEA_Enterprise_ABM_2025,1099,2510,107.45,Bot Anomaly: Clicks > Impressions
+ADS-003605,05-Jul-2025,Meta_Carousel_Feature_Launch_2025,4029,8000,84.14,Bot Anomaly: Clicks > Impressions
+ADS-003751,2025-12-04,Meta_Carousel_Feature_Launch_2025,5451,7614,125.70,Bot Anomaly: Clicks > Impressions
+ADS-002521,2025-10-09,Google_Q4_Promo_Search_Exact_2025,394,772,87.42,Bot Anomaly: Clicks > Impressions
+ADS-011713,2025-03-15,Email_Webinar_Reminder_Series_2025,1408,2613,22.07,Bot Anomaly: Clicks > Impressions
+ADS-003875,2025-04-27,Meta_Broad_Interest_Cold_01_2025,5689,93,-92.62,Billing Glitch: Negative or Zero Spend
+ADS-009711,2025-06-20,YouTube_Retargeting_Demo_Walkthrough_2025,5506,78,-41.79,Billing Glitch: Negative or Zero Spend
+ADS-000295,2025-03-23,Google_HighIntent_Analytics_SaaS_2025,392,26,-93.61,Billing Glitch: Negative or Zero Spend
+ADS-001623,2025-01-23,Google_SMB_Pricing_Keywords_2025,378,20,-89.77,Billing Glitch: Negative or Zero Spend
+ADS-000823,2025-01-21,Google_Enterprise_BI_Solutions_2025,422,726,103.13,Bot Anomaly: Clicks > Impressions
+ADS-010354,08/31/2025,Email_MQL_Nurture_Sequence_2025,1632,2821,19.16,Bot Anomaly: Clicks > Impressions
+ADS-000815,2025-01-13,Google_Enterprise_BI_Solutions_2025,416,902,94.58,Bot Anomaly: Clicks > Impressions
+ADS-011046,2025-01-14,Email_Quarterly_ROI_Benchmark_2025,1939,3238,32.79,Bot Anomaly: Clicks > Impressions
+ADS-010788,22-Apr-2025,Email_Abandoned_Demo_Recovery_2025,2708,6341,24.51,Bot Anomaly: Clicks > Impressions
+ADS-007942,26-Aug-2025,LinkedIn_Event_Booth_Followup_2025,1137,2280,102.61,Bot Anomaly: Clicks > Impressions
+ADS-011131,04/10/2025,Email_Quarterly_ROI_Benchmark_2025,1437,3327,31.00,Bot Anomaly: Clicks > Impressions
+ADS-000729,2025-06-26,Google_Competitor_Comparison_2025,371,16,-87.81,Billing Glitch: Negative or Zero Spend
+ADS-003582,2025-06-12,Meta_Carousel_Feature_Launch_2025,2802,41,-89.67,Billing Glitch: Negative or Zero Spend
