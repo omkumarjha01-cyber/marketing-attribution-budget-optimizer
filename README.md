@@ -1,7 +1,12 @@
 # Multi-Channel Marketing Attribution, Data Cleaning Pipeline & Budget Optimizer
 
-> **End-to-End Portfolio Project for Senior / 3+ YOE Marketing Data Analyst Roles**  
-> **Tech Stack:** MySQL 8.0 (ELT, Star Schema, Window Functions) • Excel (362 Live Formulas & What-If Simulator) • Power BI (Star Schema, DAX, Power Query M, Custom Theme) • Interactive Web Preview
+![MySQL 8.0](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-362_Live_Formulas-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-Star_Schema_%26_DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-ETL_Verification-3776AB?style=flat-square&logo=python&logoColor=white)
+
+> **End-to-End Marketing Analytics Portfolio Project** — Unifying **37,314 messy raw ad-platform & CRM rows** into a **MySQL 8.0 Star Schema**, a **4-Model Multi-Touch Attribution Engine**, a **7-Sheet Excel What-If Budget Simulator**, and a **3-Page Power BI Executive Dashboard**.  
+> **Live Interactive Dashboard Preview:** [Launch Interactive Dashboard](https://omkumarjha01-cyber.github.io/marketing-attribution-budget-optimizer/dashboard_preview/) *(also runs offline via `dashboard_preview/index.html`)*
 
 ---
 
@@ -19,6 +24,19 @@ In this project, I built an end-to-end marketing analytics pipeline unifying **3
 | **Wasted Spend Identification** | Pinpointed **7 underperforming campaigns** burning **$314,555 (26.2% of total budget)** at `< 0.40x` Time-Decay ROAS (generating only `$48.8K` combined revenue). | Clear, campaign-level cut/pause roadmap across 4 ad platforms. |
 | **Budget Optimization Impact** | Reallocating **70% of wasted spend ($220.2K)** into proven Star campaigns (`>= 3.5x` ROAS) with a conservative `0.85x` diminishing-returns discount projects **+$1.24M incremental revenue (+23.7% ROAS lift, from `4.38x` → `5.41x`)**. | **Zero increase** in total marketing budget required. |
 | **Creative Fatigue Discovery** | Ads running **61+ days** without refresh suffered **35%–54% CTR collapse** and **+33%–67% CPC inflation** across `$143.6K` of spend on Meta, YouTube, and LinkedIn. | Recommended mandatory **45-day creative refresh SLA**. |
+
+---
+
+## Visual Analytics & Key Insights
+
+### 1. Multi-Touch Attribution Impact (Last-Touch vs. Time-Decay)
+![Multi-Touch Attribution Impact](docs/images/01_attribution_roas_shift.png)
+
+### 2. FY 2025 Monthly Spend, Revenue & Blended MER Trend
+![Monthly Spend vs Revenue and MER](docs/images/02_monthly_spend_revenue_mer.png)
+
+### 3. Wasted Spend Leakage ($314.6K) & Ad Creative Fatigue Curve
+![Wasted Spend and Creative Fatigue](docs/images/03_wasted_spend_and_creative_fatigue.png)
 
 ---
 
